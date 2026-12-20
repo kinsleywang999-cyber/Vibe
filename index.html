@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#073c9b">
+  <meta name="description" content="Kinsley 王妍泓的个人简历：教育经历、项目经历、工作与实习、优势与技能。">
+  <title>Kinsley / Portfolio · 个人简历</title>
+  <link rel="preload" as="image" href="assets/cover.png">
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="resume.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1 class="sr-only">Kinsley 王妍泓 · About Me 个人介绍</h1>
+    <section class="stage" aria-label="Kinsley 互动简历封面">
+      <img id="cover" class="scene" src="assets/cover.png" width="2048" height="1152" alt="Kinsley，蓝白穿搭人物。爱好：跳舞、摄影、塔罗占星。">
+      <div class="states" aria-hidden="true">
+        <img class="scene state" data-state="education" src="assets/01.png" alt="" decoding="async">
+        <img class="scene state" data-state="projects" src="assets/02.png" alt="" decoding="async">
+        <img class="scene state" data-state="experience" src="assets/03.png" alt="" decoding="async">
+        <img class="scene state" data-state="skills" src="assets/04.png" alt="" decoding="async">
+      </div>
+      <nav class="hotspots" aria-label="简历栏目">
+        <button class="hotspot education" data-section="education" aria-haspopup="dialog"><span class="sr-only">01 教育经历 / Education</span></button>
+        <button class="hotspot projects" data-section="projects" aria-haspopup="dialog"><span class="sr-only">02 项目经历 / Projects</span></button>
+        <button class="hotspot experience" data-section="experience" aria-haspopup="dialog"><span class="sr-only">03 工作与实习 / Work & Internships</span></button>
+        <button class="hotspot skills" data-section="skills" aria-haspopup="dialog"><span class="sr-only">04 优势与技能 / Strengths & Skills</span></button>
+      </nav>
+      <div id="intro" class="intro" hidden>
+        <video id="greeting" muted playsinline preload="metadata" poster="assets/cover.png" aria-label="Kinsley 人物打招呼开场动画（静音）"><source src="assets/intro.mp4" type="video/mp4"></video>
+        <button id="skip" class="pill skip">跳过开场 <span>Skip intro →</span></button>
+      </div>
+    </section>
+    <nav class="mobile-nav" aria-label="手机端简历栏目">
+      <button data-section="education" aria-haspopup="dialog"><b>01</b><span>教育经历<small>Education</small></span><i>↗</i></button>
+      <button data-section="projects" aria-haspopup="dialog"><b>02</b><span>项目经历<small>Projects</small></span><i>↗</i></button>
+      <button data-section="experience" aria-haspopup="dialog"><b>03</b><span>工作与实习<small>Work & Internships</small></span><i>↗</i></button>
+      <button data-section="skills" aria-haspopup="dialog"><b>04</b><span>优势与技能<small>Strengths & Skills</small></span><i>↗</i></button>
+    </nav>
+    <footer class="controls">
+      <div class="actions"><button id="replay" class="text-button">↻ 重新播放 <span>Replay</span></button><button id="share" class="text-button">↗ 分享链接 <span>Share</span></button></div>
+      <label class="motion"><input type="checkbox" id="reduce-motion"> 减少动态 <span>Reduce motion</span></label>
+    </footer>
+    <p id="status" role="status" aria-live="polite"></p>
+  </main>
+  <dialog id="details" aria-labelledby="detail-title">
+    <div class="dialog-header"><div><span id="detail-number" class="eyebrow"></span><h2 id="detail-title"></h2><p id="detail-subtitle"></p></div><button id="close-details" class="close" aria-label="关闭详情 / Close details">×</button></div>
+    <div id="detail-content" class="dialog-body"></div>
+  </dialog>
+  <dialog id="share-dialog" aria-labelledby="share-title"><div class="dialog-header"><h2 id="share-title">分享链接 / Share</h2><button id="close-share" class="close" aria-label="关闭 / Close">×</button></div><div class="dialog-body"><label for="share-url">网站链接 / Website link</label><input id="share-url" type="url" readonly><button id="copy-link" class="pill">复制链接 / Copy link</button><p id="copy-status" role="status"></p></div></dialog>
+  <noscript><p class="no-script">请启用 JavaScript 以查看简历详情与互动。Please enable JavaScript to explore this résumé.</p></noscript>
+</body>
+</html>
